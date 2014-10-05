@@ -12,3 +12,4 @@
 
 # Installation steps
 
+$ git clone https://github.com/wl-net/dataview.git
