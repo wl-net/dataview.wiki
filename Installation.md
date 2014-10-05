@@ -1,0 +1,14 @@
+# Base System requirements
+
+## Hardware
+
+* 4GB of ram
+* 2-4 CPU cores
+
+## Software
+
+* Ubuntu 14.04 
+* Python 3.4
+
+# Installation steps
+
