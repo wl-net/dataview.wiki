@@ -13,3 +13,5 @@
 # Installation steps
 
 $ git clone https://github.com/wl-net/dataview.git
+$ cp dataview/config/dataview.conf /etc/apache2/sites-available/
+$ sudo a2ensite dataview
