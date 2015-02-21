@@ -6,5 +6,9 @@ Dataview's early development efforts were focused on requiring authentication fo
 
 # Security Team: Call to review
 
-* Third Party
-*** Django Guardian
+## Internal Components
+
+
+## Third Party Components
+* Django Guardian
+* Django Rest Framework
