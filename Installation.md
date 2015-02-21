@@ -11,6 +11,7 @@
 * Python 3.4
 
 ### Third Party Modules
+Make sure you are installing the python 3.x version of these modules (using your distribution's package manager, pip3 or pip-python3)
 
 * django-guardian
 * django-bootstrap3
