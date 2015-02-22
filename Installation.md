@@ -14,6 +14,7 @@
 ### Ubuntu 14.04 Package List
 
 * python3-pip
+* postgresql-server-dev-all
 
 Or as one command:
 <pre>
