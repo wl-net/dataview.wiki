@@ -28,7 +28,7 @@ Make sure you are installing the python 3.x version of these modules (using your
 * django-bootstrap3
 * requests
 * djangorestframework
-* djangobootstrapnavtags
+* django-bootstrap-navtags
 
 # Run (in test mode):
 <pre>
