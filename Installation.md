@@ -2,7 +2,7 @@
 
 ## Hardware
 
-* 4GB of ram
+* 1GB of ram
 * 2-4 CPU cores
 
 ## Software
@@ -13,9 +13,11 @@
 ### Third Party Modules
 Make sure you are installing the python 3.x version of these modules (using your distribution's package manager, pip3 or pip-python3)
 
+* dashing
 * django-guardian
 * django-bootstrap3
 * requests
+* django-rest-framework
 
 # Run (in test mode):
 <pre>
