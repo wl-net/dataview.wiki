@@ -25,6 +25,7 @@ Or as one command:
 ### Third Party Modules
 Make sure you are installing the python 3.x version of these modules (using your distribution's package manager, pip3 or pip-python3)
 
+* django-filter
 * django-dashing
 * django-guardian
 * django-bootstrap3
