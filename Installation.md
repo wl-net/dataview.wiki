@@ -15,6 +15,7 @@
 
 * python3-pip
 * postgresql-server-dev-all
+* psycopg2
 
 Or as one command:
 <pre>
