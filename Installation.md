@@ -33,16 +33,18 @@ Make sure you are installing the python 3.x version of these modules (using your
 * djangorestframework
 * django-bootstrap-navtags
 
-# Run (in test mode):
+# Getting Started
 <pre>
 $ git clone https://github.com/wl-net/dataview.git
 </pre>
-
 Follow the **Configuration** section to learn how to configure Dataview.
 
+Once configured:
 <pre>
 $ python3 manage.py runserver 0.0.0.0:8000
 </pre>
+
+To deploy Dataview with Apache review the **Configure Apache** section.
 
 # Configuration
 1. Copy dataview/settings.dist.py to dataview/settings.py 
@@ -84,10 +86,13 @@ CREATE EXTENSION fuzzystrmatch;
 CREATE EXTENSION postgis_tiger_geocoder;
 </pre>
 
-# Installation steps
+# Run (in test mode):
 <pre>
-$ git clone https://github.com/wl-net/dataview.git
-$ cd dataview
+$ python3 manage.py
+</pre>
+
+# Configure Apache
+<pre>
 $ cp dataview/config/dataview.conf /etc/apache2/sites-available/
 $ sudo a2ensite dataview
 </pre>
