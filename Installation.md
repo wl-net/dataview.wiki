@@ -9,6 +9,7 @@
 
 * Ubuntu 14.04 
 * Python 3.4
+* Postgres with PostGIS
 
 ### Third Party Modules
 Make sure you are installing the python 3.x version of these modules (using your distribution's package manager, pip3 or pip-python3)
