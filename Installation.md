@@ -58,12 +58,12 @@ https://docs.djangoproject.com/en/1.7/ref/settings/
 1. Change user to the postgres user:
 <pre># su postgres -</pre>
 2. Create the user for dataview
-3. <pre>$ createuser myuser</pre>
-4. Run the postgres shell:
+<pre>$ createuser myuser</pre>
+3. Run the postgres shell:
 <pre>$ psql template1</pre>
-5. Create the database
+4. Create the database
 <pre>CREATE DATABASE dataview;</pre>
-6. Allow access to the database
+5. Allow access to the database
 <pre>
 GRANT ALL ON ALL TABLES IN SCHEMA public to "myuser";
 GRANT ALL ON ALL SEQUENCES IN SCHEMA public to "myuser";
