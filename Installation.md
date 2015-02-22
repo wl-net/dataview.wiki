@@ -33,6 +33,9 @@ $ python3 manage.py runserver 0.0.0.0:8000
 2. Set the SECRET_KEY directive.
 3. Configure the DATABASES section. 
 
+Detailed documentation of core django configuration options is provided on the djangoproject website:
+https://docs.djangoproject.com/en/1.7/ref/settings/
+
 # Installation steps
 <pre>
 $ git clone https://github.com/wl-net/dataview.git
