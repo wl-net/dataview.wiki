@@ -60,12 +60,12 @@ https://docs.djangoproject.com/en/1.7/ref/settings/
 2. Run the postgres shell:
 <pre>$ psql template1</pre>
 3. Create the database
-<pre>CREATE DATABASE dataview</pre>
+<pre>CREATE DATABASE dataview;</pre>
 4. Allow access to the database
 <pre>
-GRANT ALL ON ALL TABLES IN SCHEMA public to "user"
-GRANT ALL ON ALL SEQUENCES IN SCHEMA public to "user"
-GRANT ALL ON ALL FUNCTIONS IN SCHEMA public to "user"
+GRANT ALL ON ALL TABLES IN SCHEMA public to "user";
+GRANT ALL ON ALL SEQUENCES IN SCHEMA public to "user";
+GRANT ALL ON ALL FUNCTIONS IN SCHEMA public to "user";
 </pre>
 
 # Installation steps
