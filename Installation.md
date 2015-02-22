@@ -22,7 +22,7 @@ Make sure you are installing the python 3.x version of these modules (using your
 $ git clone https://github.com/wl-net/dataview.git
 </pre>
 
-Edit dataview/settings.py accordingly.
+Edit dataview/settings.py to set SECRET_KEY.
 
 <pre>
 $ python3 manage.py runserver 0.0.0.0:8000
