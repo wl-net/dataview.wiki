@@ -46,11 +46,19 @@ $ python3 manage.py runserver 0.0.0.0:8000
 # Configuration
 1. Copy dataview/settings.dist.py to dataview/settings.py 
 2. Set the SECRET_KEY directive.
-3. Configure the DATABASES section. 
-4. run python3 manage.py syncdb
+3. Configure the DATABASES section.
+4. Follow the section on "Postgres Configuration"
+5. run python3 manage.py syncdb
 
 Detailed documentation of core django configuration options is provided on the djangoproject website:
 https://docs.djangoproject.com/en/1.7/ref/settings/
+
+# Configure Postgres
+
+1. Change user to the postgres user:
+<pre># su postgres -</pre>
+2. Run the postgres shell:
+<pre>$ psql template1</pre>
 
 # Installation steps
 <pre>
