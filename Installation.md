@@ -15,6 +15,11 @@
 
 * python3-pip
 
+Or as one command:
+<pre>
+
+</pre>
+
 ### Third Party Modules
 Make sure you are installing the python 3.x version of these modules (using your distribution's package manager, pip3 or pip-python3)
 
