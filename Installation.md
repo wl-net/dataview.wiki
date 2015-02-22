@@ -88,11 +88,12 @@ CREATE EXTENSION postgis_tiger_geocoder;
 
 # Run (in test mode):
 <pre>
-$ python3 manage.py
+$ python3 manage.py runserver 0.0.0.0:8000
 </pre>
 
 # Configure Apache
 <pre>
 $ cp dataview/config/dataview.conf /etc/apache2/sites-available/
 $ sudo a2ensite dataview
+$ sudo service apache2 restart
 </pre>
