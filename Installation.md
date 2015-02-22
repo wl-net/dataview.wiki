@@ -27,7 +27,8 @@ Make sure you are installing the python 3.x version of these modules (using your
 * django-guardian
 * django-bootstrap3
 * requests
-* django-rest-framework
+* djangorestframework
+* djangobootstrapnavtags
 
 # Run (in test mode):
 <pre>
