@@ -47,9 +47,11 @@ $ python3 manage.py runserver 0.0.0.0:8000
 # Configuration
 1. Copy dataview/settings.dist.py to dataview/settings.py 
 2. Set the SECRET_KEY directive.
-3. Configure the DATABASES section.
-4. Follow the section on "Postgres Configuration"
-5. run python3 manage.py syncdb
+3. Set the STATIC_ROOT directive to <pre>/path/to/dataview/.static</pre>
+4. Configure the DATABASES section.
+5. Follow the section on "Postgres Configuration"
+6. run <pre>python3 manage.py syncdb</pre>
+7. run <pre>echo "yes" | python3 manage.py collectstatic</pre>
 
 Detailed documentation of core django configuration options is provided on the djangoproject website:
 https://docs.djangoproject.com/en/1.7/ref/settings/
