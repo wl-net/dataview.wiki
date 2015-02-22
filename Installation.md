@@ -71,6 +71,16 @@ GRANT ALL ON ALL FUNCTIONS IN SCHEMA public to "myuser";
 </pre>
 Note: Press ctrl+d to escape the postgres shell.
 
+6. Login to your new database:
+<pre>$ psql dataview</pre>
+7. Enable PostGIS:
+<pre>
+CREATE EXTENSION postgis;
+CREATE EXTENSION postgis_topology;
+CREATE EXTENSION fuzzystrmatch;
+CREATE EXTENSION postgis_tiger_geocoder;
+</pre>
+
 # Installation steps
 <pre>
 $ git clone https://github.com/wl-net/dataview.git
