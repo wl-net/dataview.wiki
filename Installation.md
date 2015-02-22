@@ -22,11 +22,16 @@ Make sure you are installing the python 3.x version of these modules (using your
 $ git clone https://github.com/wl-net/dataview.git
 </pre>
 
-Edit dataview/settings.py to set SECRET_KEY.
+Follow the **Configuration** section to learn how to configure Dataview.
 
 <pre>
 $ python3 manage.py runserver 0.0.0.0:8000
 </pre>
+
+# Configuration
+1. Copy dataview/settings.dist.py to dataview/settings.py 
+2. Set the SECRET_KEY directive.
+3. Configure the DATABASES section. 
 
 # Installation steps
 <pre>
