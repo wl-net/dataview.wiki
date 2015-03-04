@@ -44,7 +44,7 @@ Once configured:
 $ python3 manage.py runserver 0.0.0.0:8000
 </pre>
 
-To deploy Dataview with Apache review the **Configure Apache** section.
+To deploy Dataview with Apache review the **Configure Apache** section. Navigate to the instance you configured, for example http://DATAVIEW:8000/ to get started.
 
 # Configuration
 1. Copy dataview/settings.dist.py to dataview/settings.py 
