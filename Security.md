@@ -6,6 +6,10 @@ Dataview's early development efforts were focused on requiring authentication fo
 
 # Security Team: Call to review
 
+## Generalized Concerns
+
+* Certificate Pinning (what aspects of the certificate are pinned when using the requests library)
+
 ## Internal Components
 
 
