@@ -13,12 +13,12 @@ The code for the storing pinned certificates is located in dataview/models.py (*
 The following is an example from Dataview's JSON RPC transport. Note that by handing this at a transport level it is not necessary to perform certificate pinning when adding additional automators or implementing extensions on top of Dataview
 
 <pre>
-        if self.certificate is not None:
-            try:
-                cert_file = X509Certificate.get_file_from_str(self.certificate)
-            except ObjectDoesNotExist:
-                cert_file = X509Certificate.create_from_str(self.certificate).file_name
-            r = requests.post(self.target, data = json.dumps(req),
-                              headers = { 'Authorization': 'Token ' + self.apikey },
-                              verify=cert_file)
+if self.certificate is not None:
+    try:
+        cert_file = X509Certificate.get_file_from_str(self.certificate)
+    except ObjectDoesNotExist:
+        cert_file = X509Certificate.create_from_str(self.certificate).file_name
+    r = requests.post(self.target, data = json.dumps(req),
+                      headers = { 'Authorization': 'Token ' + self.apikey },
+                      verify=cert_file)
 </pre>
