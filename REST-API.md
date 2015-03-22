@@ -1,0 +1,1 @@
+Dataview uses Django Rest Framework to implement a REST API for all of Dataview.
