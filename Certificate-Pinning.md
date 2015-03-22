@@ -1,4 +1,4 @@
-Whenever you need to communicate with a server that is not trusted by your system's certificate store or need an additional level of assurance against MitM attacks, you should Dataview's certificate pinning mechanism. 
+Whenever you need to communicate with a server that is not trusted by your system's certificate store or need an additional level of assurance against MitM attacks, you should Dataview's certificate pinning mechanism. This will ensure that Dataview only communicates with the server you intend it to.
 
 # Configuring Certificates in Dataview UI
 
