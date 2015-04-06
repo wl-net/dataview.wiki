@@ -1,3 +1,3 @@
-### 1.0
+## 1.0
 
-TODO
+This release is based on django 1.8
