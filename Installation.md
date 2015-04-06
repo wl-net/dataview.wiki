@@ -32,6 +32,7 @@ Make sure you are installing the python 3.x version of these modules (using your
 * requests
 * djangorestframework
 * django-bootstrap-navtags
+* django-formtools
 
 # Getting Started
 <pre>
